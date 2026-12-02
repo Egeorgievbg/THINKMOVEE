@@ -221,8 +221,8 @@ export const PROGRAMS: ProgramItem[] = [
     location: "Онлайн",
     price: "от 10 € / урок",
     meta: ["18+ г.", "Всички нива", "Онлайн", "Групово / 1:1"],
-    image: "/images/blog/online-chess-kids.webp",
-    imageAlt: "Онлайн уроци по шах за възрастни с интерактивна дъска",
+    image: "/images/sections/audience-adult.webp",
+    imageAlt: "Системно обучение по шах за възрастни на класическа дървена дъска",
     suitableFor: [
       "Абсолютни начинаещи",
       "Любители, които играят редовно",
@@ -275,7 +275,7 @@ export const ONLINE_PROGRAM: ProgramItem = {
   location: "Онлайн",
   price: "от 10 € / урок",
   meta: ["Деца + възрастни", "На живо", "Групово / 1:1", "Гъвкав график"],
-  image: "/images/blog/online-chess-kids.webp",
+  image: "/images/schedule/online-kids.webp",
   imageAlt: "Онлайн урок по шах на живо с интерактивна дъска",
   suitableFor: [
     "Ученици извън Плевен",
@@ -585,6 +585,8 @@ export const SCHEDULE_ITEMS = [
     title: "Начинаещи 6–8 г.",
     days: "Вторник / Четвъртък",
     time: "17:30",
+    image: "/images/schedule/pleven-start.webp",
+    imageAlt: "Група по шах за начинаещи деца 6–8 г. в Плевен",
   },
   {
     id: "pleven-build",
@@ -593,6 +595,8 @@ export const SCHEDULE_ITEMS = [
     title: "Развитие 9–12 г.",
     days: "Понеделник / Сряда",
     time: "18:30",
+    image: "/images/schedule/pleven-build.webp",
+    imageAlt: "Група по шах за развитие 9–12 г. в Плевен",
   },
   {
     id: "online-adults",
@@ -601,6 +605,8 @@ export const SCHEDULE_ITEMS = [
     title: "Възрастни",
     days: "Сряда · онлайн",
     time: "20:00",
+    image: "/images/schedule/online-adults.webp",
+    imageAlt: "Онлайн група по шах за възрастни",
   },
   {
     id: "online-kids",
@@ -609,5 +615,7 @@ export const SCHEDULE_ITEMS = [
     title: "Деца онлайн 7–14 г.",
     days: "Вторник / Четвъртък · онлайн",
     time: "18:00",
+    image: "/images/schedule/online-kids.webp",
+    imageAlt: "Онлайн обучение по шах за деца 7–14 г.",
   },
 ];

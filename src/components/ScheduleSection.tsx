@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { SCHEDULE_ITEMS } from "@/lib/site-data";
@@ -55,19 +56,30 @@ export function ScheduleSection() {
         <div className="schedule-grid">
           {items.map((item) => (
             <article className="schedule-card" key={item.id}>
-              <div>
-                <span className="status-dot" /> {item.status}
+              <div className="schedule-media">
+                <Image
+                  src={item.image}
+                  alt={item.imageAlt}
+                  fill
+                  sizes="(max-width: 767px) 100vw, (max-width: 900px) 50vw, 33vw"
+                  style={{ objectFit: "cover" }}
+                />
+                <span className="schedule-badge">
+                  <span className="status-dot" /> {item.status}
+                </span>
               </div>
-              <h3>{item.title}</h3>
-              <p>
-                <Calendar size={15} aria-hidden="true" /> {item.days}
-              </p>
-              <p>
-                <Clock size={15} aria-hidden="true" /> <b>{item.time}</b>
-              </p>
-              <Link className="text-action" href="/probna-otsenka">
-                Провери възможностите <ArrowRight size={15} aria-hidden="true" />
-              </Link>
+              <div className="schedule-body">
+                <h3>{item.title}</h3>
+                <p>
+                  <Calendar size={15} aria-hidden="true" /> {item.days}
+                </p>
+                <p>
+                  <Clock size={15} aria-hidden="true" /> <b>{item.time}</b>
+                </p>
+                <Link className="text-action" href="/probna-otsenka">
+                  Провери възможностите <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </div>
             </article>
           ))}
         </div>

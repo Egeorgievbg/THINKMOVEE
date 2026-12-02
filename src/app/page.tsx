@@ -163,58 +163,102 @@ export default function HomePage() {
               className="audience-card accent-mint"
               href="/programi/shah-za-deca/nachinaeshti"
             >
-              <span className="card-number">01</span>
-              <div>
-                <h3>Детето ми започва сега</h3>
-                <p>Първи стъпки, правила, основни идеи и любов към играта.</p>
+              <div className="audience-media">
+                <Image
+                  src="/images/sections/audience-start.webp"
+                  alt="Дете прави първи стъпки в шахмата на дървена дъска"
+                  fill
+                  sizes="(max-width: 767px) 100vw, (max-width: 1180px) 50vw, 25vw"
+                  style={{ objectFit: "cover" }}
+                />
+                <span className="card-number">01</span>
               </div>
-              <span className="text-action">
-                Виж програмата <ArrowRight size={15} aria-hidden="true" />
-              </span>
+              <div className="audience-body">
+                <div>
+                  <h3>Детето ми започва сега</h3>
+                  <p>Първи стъпки, правила, основни идеи и любов към играта.</p>
+                </div>
+                <span className="text-action">
+                  Виж програмата <ArrowRight size={15} aria-hidden="true" />
+                </span>
+              </div>
             </Link>
 
             <a className="audience-card accent-amber" href="#finder">
-              <span className="card-number">02</span>
-              <div>
-                <h3>Детето ми вече играе</h3>
-                <p>
-                  По-малко случайни ходове. Повече стратегия, анализ и система.
-                </p>
+              <div className="audience-media">
+                <Image
+                  src="/images/sections/audience-build.webp"
+                  alt="Деца тренират тактика и стратегия с треньор по шах"
+                  fill
+                  sizes="(max-width: 767px) 100vw, (max-width: 1180px) 50vw, 25vw"
+                  style={{ objectFit: "cover" }}
+                />
+                <span className="card-number">02</span>
               </div>
-              <span className="text-action">
-                Определи нивото <ArrowRight size={15} aria-hidden="true" />
-              </span>
+              <div className="audience-body">
+                <div>
+                  <h3>Детето ми вече играе</h3>
+                  <p>
+                    По-малко случайни ходове. Повече стратегия, анализ и система.
+                  </p>
+                </div>
+                <span className="text-action">
+                  Определи нивото <ArrowRight size={15} aria-hidden="true" />
+                </span>
+              </div>
             </a>
 
             <Link
               className="audience-card accent-coral"
               href="/programi/turnirna-podgotovka"
             >
-              <span className="card-number">03</span>
-              <div>
-                <h3>Подготвяме се за турнири</h3>
-                <p>Анализ на партии, слабости, тренировъчен план и практика.</p>
+              <div className="audience-media">
+                <Image
+                  src="/images/sections/audience-compete.webp"
+                  alt="Подготовка за шахматни турнири с часовник и анализ"
+                  fill
+                  sizes="(max-width: 767px) 100vw, (max-width: 1180px) 50vw, 25vw"
+                  style={{ objectFit: "cover" }}
+                />
+                <span className="card-number">03</span>
               </div>
-              <span className="text-action">
-                Турнирна подготовка <ArrowRight size={15} aria-hidden="true" />
-              </span>
+              <div className="audience-body">
+                <div>
+                  <h3>Подготвяме се за турнири</h3>
+                  <p>Анализ на партии, слабости, тренировъчен план и практика.</p>
+                </div>
+                <span className="text-action">
+                  Турнирна подготовка <ArrowRight size={15} aria-hidden="true" />
+                </span>
+              </div>
             </Link>
 
             <Link
               className="audience-card accent-navy"
               href="/programi/shah-za-vazrastni"
             >
-              <span className="card-number">04</span>
-              <div>
-                <h3>Искам да уча като възрастен</h3>
-                <p>
-                  От първата партия до системно подобрение — без значение от
-                  възрастта.
-                </p>
+              <div className="audience-media">
+                <Image
+                  src="/images/sections/audience-adult.webp"
+                  alt="Обучение по шах за възрастни на класическа дъска"
+                  fill
+                  sizes="(max-width: 767px) 100vw, (max-width: 1180px) 50vw, 25vw"
+                  style={{ objectFit: "cover" }}
+                />
+                <span className="card-number">04</span>
               </div>
-              <span className="text-action">
-                Шах за възрастни <ArrowRight size={15} aria-hidden="true" />
-              </span>
+              <div className="audience-body">
+                <div>
+                  <h3>Искам да уча като възрастен</h3>
+                  <p>
+                    От първата партия до системно подобрение — без значение от
+                    възрастта.
+                  </p>
+                </div>
+                <span className="text-action">
+                  Шах за възрастни <ArrowRight size={15} aria-hidden="true" />
+                </span>
+              </div>
             </Link>
           </div>
         </div>
@@ -260,30 +304,41 @@ export default function HomePage() {
           <div className="program-grid">
             {PROGRAMS.map((program) => (
               <article className="program-card" key={program.code}>
-                <div className="program-top">
-                  <span className="program-code">{program.code}</span>
-                  <span className="level-pill">{program.levelPill}</span>
+                <div className="program-media">
+                  <Image
+                    src={program.image}
+                    alt={program.imageAlt}
+                    fill
+                    sizes="(max-width: 767px) 100vw, (max-width: 1180px) 50vw, 25vw"
+                    style={{ objectFit: "cover" }}
+                  />
                 </div>
-                <h3>{program.cardTitle}</h3>
-                <p>{program.shortDescription}</p>
-                <ul>
-                  <li>
-                    <Users size={14} aria-hidden="true" /> {program.age}
-                  </li>
-                  <li>
-                    <Calendar size={14} aria-hidden="true" /> {program.format}
-                  </li>
-                  <li>
-                    <MapPin size={14} aria-hidden="true" /> {program.location}
-                  </li>
-                </ul>
-                <div className="program-price">
-                  <small>Цена</small>
-                  <b>{program.price}</b>
+                <div className="program-body">
+                  <div className="program-top">
+                    <span className="program-code">{program.code}</span>
+                    <span className="level-pill">{program.levelPill}</span>
+                  </div>
+                  <h3>{program.cardTitle}</h3>
+                  <p>{program.shortDescription}</p>
+                  <ul>
+                    <li>
+                      <Users size={14} aria-hidden="true" /> {program.age}
+                    </li>
+                    <li>
+                      <Calendar size={14} aria-hidden="true" /> {program.format}
+                    </li>
+                    <li>
+                      <MapPin size={14} aria-hidden="true" /> {program.location}
+                    </li>
+                  </ul>
+                  <div className="program-price">
+                    <small>Цена</small>
+                    <b>{program.price}</b>
+                  </div>
+                  <Link className="text-action" href={program.href}>
+                    Виж програмата <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
                 </div>
-                <Link className="text-action" href={program.href}>
-                  Виж програмата <ArrowRight size={15} aria-hidden="true" />
-                </Link>
               </article>
             ))}
           </div>
@@ -292,7 +347,16 @@ export default function HomePage() {
 
       {/* 6. Player Journey */}
       <section className="section journey-section" id="journey">
-        <div className="shell">
+        <div className="journey-backdrop" aria-hidden="true">
+          <Image
+            src="/images/sections/journey-bg.svg"
+            alt=""
+            fill
+            sizes="100vw"
+            style={{ objectFit: "cover" }}
+          />
+        </div>
+        <div className="shell journey-inner">
           <div className="section-heading centered">
             <span className="eyebrow">Player Journey</span>
             <h2>Пътят на шахматиста</h2>
@@ -331,7 +395,7 @@ export default function HomePage() {
       {/* 7. Method */}
       <section className="section method-section" id="method">
         <div className="shell method-grid">
-          <div>
+          <div className="method-intro">
             <span className="eyebrow">Методика</span>
             <h2>
               Не просто урок.{" "}
@@ -339,6 +403,15 @@ export default function HomePage() {
               <em>Система.</em>
             </h2>
             <p>Всяко занятие има място в по-голям план за развитие.</p>
+            <div className="method-visual">
+              <Image
+                src="/images/sections/method-system.webp"
+                alt="Структурирана шахматна тренировка в малка група в Think Move"
+                fill
+                sizes="(max-width: 900px) 100vw, 38vw"
+                style={{ objectFit: "cover" }}
+              />
+            </div>
           </div>
           <div className="method-steps">
             <div>

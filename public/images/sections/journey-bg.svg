@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1600" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCEBE4"/>
+      <stop offset="55%" stop-color="#E6EFE9"/>
+      <stop offset="100%" stop-color="#D5E6DE"/>
+    </linearGradient>
+    <pattern id="chessGrid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#13252B" fill-opacity="0.032"/>
+      <rect x="40" y="40" width="40" height="40" fill="#13252B" fill-opacity="0.032"/>
+    </pattern>
+    <radialGradient id="amberGlow" cx="0.82" cy="0.24" r="0.45">
+      <stop offset="0%" stop-color="#E6A744" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E6A744" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mintGlow" cx="0.15" cy="0.8" r="0.45">
+      <stop offset="0%" stop-color="#41795D" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#41795D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="620" fill="url(#bgGrad)"/>
+  <rect width="1600" height="620" fill="url(#chessGrid)"/>
+  <rect width="1600" height="620" fill="url(#amberGlow)"/>
+  <rect width="1600" height="620" fill="url(#mintGlow)"/>
+
+  <!-- Subtle architectural chess coordinate lines & strategic arcs -->
+  <g stroke="#18373E" stroke-opacity="0.08" stroke-width="1.2">
+    <path d="M-40 500 C 260 440, 420 220, 780 260 C 1120 298, 1280 140, 1640 120" stroke-dasharray="6 8"/>
+    <path d="M-20 560 C 340 520, 560 360, 920 340 C 1220 322, 1380 240, 1640 210"/>
+    <circle cx="240" cy="436" r="6" fill="#41795D" fill-opacity="0.18"/>
+    <circle cx="780" cy="260" r="7" fill="#E6A744" fill-opacity="0.28"/>
+    <circle cx="1310" cy="176" r="6" fill="#DF765F" fill-opacity="0.22"/>
+  </g>
+
+  <!-- Subtle oversized Staunton knight silhouette watermark on right -->
+  <g transform="translate(1240, 90) scale(1.35)" fill="#13252B" fill-opacity="0.045">
+    <path d="M126 296H34c-6 0-10 4-10 10v14h112v-14c0-6-4-10-10-10Zm-8-24H42l8-28h60l8 28Zm-6-44H48c4-32 22-56 46-74-8-2-18 2-26 8-6 4-14 2-18-4l-14-20c-4-6-2-14 4-18l30-22c6-4 10-10 12-18l4-16c16 4 28 12 36 22 20 6 34 26 36 52 2 34-16 66-46 90Z"/>
+  </g>
+
+  <!-- Subtle oversized rook silhouette watermark on left -->
+  <g transform="translate(46, 260) scale(1.1)" fill="#13252B" fill-opacity="0.04">
+    <path d="M24 220h112v22H24v-22Zm14-24h84l-8-106H46l-8 106Zm-10-124h104V34h-22v18H90V34H70v18H50V34H28v38Z"/>
+  </g>
+</svg>

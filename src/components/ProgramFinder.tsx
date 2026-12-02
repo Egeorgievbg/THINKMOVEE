@@ -1,8 +1,30 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, RotateCcw } from "lucide-react";
+
+const AUDIENCE_VISUALS: Record<
+  string,
+  { image: string; alt: string; hint: string }
+> = {
+  Дете: {
+    image: "/images/sections/finder-child.webp",
+    alt: "Дете, което учи шах",
+    hint: "6–12 г.",
+  },
+  Тийнейджър: {
+    image: "/images/sections/finder-teen.webp",
+    alt: "Тийнейджър на шахматна дъска",
+    hint: "13–17 г.",
+  },
+  Възрастен: {
+    image: "/images/sections/finder-adult.webp",
+    alt: "Възрастен играч на шах",
+    hint: "18+ г.",
+  },
+};
 
 interface Answers {
   audience?: string;
@@ -133,17 +155,42 @@ export function ProgramFinder() {
       {!isDone && current ? (
         <div className="finder-question">
           <h3>{current.question}</h3>
-          <div className="finder-options">
-            {current.options.map((opt) => (
-              <button
-                key={opt}
-                type="button"
-                onClick={() => handleSelect(opt)}
-              >
-                <span>{opt}</span>
-                <ArrowRight size={16} aria-hidden="true" />
-              </button>
-            ))}
+          <div
+            className={
+              current.key === "audience"
+                ? "finder-options finder-options--visual"
+                : "finder-options"
+            }
+          >
+            {current.options.map((opt) => {
+              const visual =
+                current.key === "audience" ? AUDIENCE_VISUALS[opt] : undefined;
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  className={visual ? "finder-option-card" : undefined}
+                  onClick={() => handleSelect(opt)}
+                >
+                  {visual && (
+                    <span className="finder-option-thumb">
+                      <Image
+                        src={visual.image}
+                        alt={visual.alt}
+                        fill
+                        sizes="72px"
+                        style={{ objectFit: "cover" }}
+                      />
+                    </span>
+                  )}
+                  <span className="finder-option-text">
+                    <b>{opt}</b>
+                    {visual && <small>{visual.hint}</small>}
+                  </span>
+                  <ArrowRight size={16} aria-hidden="true" />
+                </button>
+              );
+            })}
           </div>
           {step > 0 && (
             <button
