@@ -113,8 +113,8 @@ export const PROGRAMS: ProgramItem[] = [
     location: "Плевен + онлайн",
     price: "от 45 € / месец",
     meta: ["7–14 г.", "Средно ниво", "2× седмично", "Плевен + онлайн"],
-    image: "/images/blog/stabilen-stil-deca-shah.webp",
-    imageAlt: "Ученик развива стратегическо и тактическо мислене в шахмата",
+    image: "/images/blog/analiz-na-partii.webp",
+    imageAlt: "Ученик и треньор анализират шахматна позиция на дървена дъска",
     suitableFor: [
       "Деца, които вече познават правилата и играят партии",
       "Ученици, които искат системно тактическо развитие",
@@ -165,8 +165,8 @@ export const PROGRAMS: ProgramItem[] = [
     location: "Хибридно",
     price: "индивидуална оферта",
     meta: ["Напреднали", "Групово / 1:1", "Турнирна практика", "Хибридно"],
-    image: "/images/blog/stabilen-stil-deca-shah.webp",
-    imageAlt: "Състезателна шахматна подготовка и анализ на турнирни партии",
+    image: "/images/blog/parvi-turnir.webp",
+    imageAlt: "Състезателна шахматна подготовка с часовник и анализ на турнирни партии",
     suitableFor: [
       "Ученици с турнирна цел",
       "Състезатели, които искат системен анализ",
@@ -465,8 +465,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     updatedAt: "1 декември 2026",
     author: "Дарио Дерешки",
     authorRole: "FIDE майстор · проверим профил",
-    image: "/images/blog/stabilen-stil-deca-shah.webp",
-    imageAlt: "Анализ на шахматна партия и преглед на критични позиции",
+    image: "/images/blog/analiz-na-partii.webp",
+    imageAlt: "Треньор и ученик анализират критична шахматна позиция на дървена дъска",
     toc: [
       { id: "without-engine", label: "Без енджин" },
       { id: "critical", label: "Критични моменти" },
@@ -512,8 +512,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     updatedAt: "1 декември 2026",
     author: "Михаил Гигов",
     authorRole: "FIDE майстор · проверим профил",
-    image: "/images/blog/online-chess-kids.webp",
-    imageAlt: "Подготовка на дете за първи шахматен турнир с часовник",
+    image: "/images/blog/parvi-turnir.webp",
+    imageAlt: "Дете се подготвя за шахматен турнир с дървена дъска, бланка и часовник",
     toc: [
       { id: "habits", label: "Практически навици" },
       { id: "parents", label: "Ролята на родителя" },
